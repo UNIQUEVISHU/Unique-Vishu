@@ -1,14 +1,22 @@
-# Hi 👋, I'm Vishu
+# Hi there 👋, I'm Vishu
 
-## 🚀 A Passionate Software Developer 
+## 🚀 Full Stack Developer | MERN Stack | DSA Enthusiast
 
-- 🔭 I’m currently working on **Full Stack Web Development Projects**
-- 🌱 I’m currently learning **Data Structures & Algorithms (DSA) with Java/C++**
-- 👯 I’m looking to collaborate on **Open Source and MERN Stack Projects**
-- 🤝 I’m looking for help with **Advanced Backend Development & System Design**
-- 💬 Ask me about **React, JavaScript, Appwrite, and Web Development**
-- 📫 How to reach me: uniquevishu104@gmail.com
-- ⚡ Fun fact: *I love building projects more than watching tutorials 😄*
+I'm a passionate software developer and Computer Science enthusiast who enjoys building scalable web applications and solving algorithmic problems. I love transforming ideas into real-world products while continuously improving my problem-solving and development skills.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 B.Tech Student at **Netaji Subhas University of Technology (NSUT), Delhi**
+- 💻 Passionate about **Software Engineering** and **Full Stack Development**
+- 🌱 Currently sharpening my skills in **Data Structures & Algorithms (C++)**, **Backend Development**, and **System Design**
+- 🚀 Building modern web applications using the **MERN Stack**
+- 🏆 Regularly solving coding problems on **LeetCode**
+- 🤝 Open to collaborating on **Open Source**, **Full Stack**, and **Developer Tooling** projects
+- 📚 Always learning new technologies and best development practices
+
+---
 
 ---
 
